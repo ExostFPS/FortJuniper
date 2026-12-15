@@ -1,5 +1,20 @@
 # Fort Juniper release history
 
+## v0.4.0 — Lighting and architecture
+
+### Added
+
+- 94 room switches, 123 fluorescent fixtures, switch coordinates and 42 planting beds.
+
+### Changed
+
+- Reworked rooflines, entrances, gate signs, masonry, pedestrian paths, markings, seats, storage and dumpster alignment.
+- Raised the surface density weight from 827 to 988.
+
+### Removed
+
+- Scattered road stains.
+
 ## v0.3.0 — Air operations and utilities
 
 ### Added
