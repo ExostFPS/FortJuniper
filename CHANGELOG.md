@@ -1,5 +1,11 @@
 # Fort Juniper release history
 
+## v1.0.3 — Unpaved evacuation turnout
+
+### Changed
+
+- Converted the bus bay and turnout to unpaved ground with footpaths through the queues and tents. Retained asphalt on the through road.
+
 ## v1.0.2 — Shuttle lanes and quarantine enclosure
 
 ### Added

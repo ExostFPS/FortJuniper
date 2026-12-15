@@ -571,19 +571,6 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
-          <point x="186" y="165" />
-          <point x="189" y="161" />
-          <point x="206" y="161" />
-          <point x="209" y="165" />
-        </coordinates>
-      </geometry>
-      <properties>
-        <property name="highway" value="tertiary" />
-      </properties>
-    </feature>
-    <feature>
-      <geometry type="Polygon">
-        <coordinates>
           <point x="160" y="160" />
           <point x="208" y="160" />
           <point x="208" y="161" />
@@ -677,8 +664,8 @@
         <coordinates>
           <point x="192" y="152" />
           <point x="193" y="152" />
-          <point x="193" y="161" />
-          <point x="192" y="161" />
+          <point x="193" y="165" />
+          <point x="192" y="165" />
         </coordinates>
       </geometry>
       <properties>
@@ -690,8 +677,8 @@
         <coordinates>
           <point x="196" y="152" />
           <point x="197" y="152" />
-          <point x="197" y="161" />
-          <point x="196" y="161" />
+          <point x="197" y="165" />
+          <point x="196" y="165" />
         </coordinates>
       </geometry>
       <properties>
@@ -703,8 +690,8 @@
         <coordinates>
           <point x="200" y="152" />
           <point x="201" y="152" />
-          <point x="201" y="161" />
-          <point x="200" y="161" />
+          <point x="201" y="165" />
+          <point x="200" y="165" />
         </coordinates>
       </geometry>
       <properties>
@@ -716,8 +703,8 @@
         <coordinates>
           <point x="204" y="152" />
           <point x="205" y="152" />
-          <point x="205" y="161" />
-          <point x="204" y="161" />
+          <point x="205" y="165" />
+          <point x="204" y="165" />
         </coordinates>
       </geometry>
       <properties>
