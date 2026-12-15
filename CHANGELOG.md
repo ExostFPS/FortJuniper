@@ -1,5 +1,12 @@
 # Fort Juniper release history
 
+## v0.9.5 — Evacuation trail
+
+### Added
+
+- Twelve connected exterior scenes with luggage, information boards, tripod lighting, planting and freight detailing.
+- A trail preview linking scenes from the shuttle stop through the post.
+
 ## v0.9.4 — Clinical workstations
 
 ### Changed
