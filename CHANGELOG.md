@@ -1,5 +1,11 @@
 # Fort Juniper release history
 
+## v1.0.12 — Exterior table cleanup
+
+### Removed
+
+- Desk phones from all seven affected outdoor tables.
+
 ## v1.0.11 — Queue and wash point
 
 ### Added
