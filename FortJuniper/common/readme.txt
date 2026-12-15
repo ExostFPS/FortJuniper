@@ -1,0 +1,1 @@
+Fort Juniper uses the 42 directory. Keep both folders.
