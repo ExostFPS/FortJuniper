@@ -33,4 +33,8 @@ objects = {
     { name = "CarRepair", type = "ZombiesType", x = 5047, y = 6852, z = 0, width = 30, height = 32 },
     { name = "Army", type = "ZombiesType", x = 5077, y = 6852, z = 0, width = 19, height = 32 },
     { name = "Army", type = "ZombiesType", x = 4903, y = 6884, z = 0, width = 193, height = 17 },
+    { name = "Army", type = "ZombiesType", x = 4869, y = 6793, z = 0, width = 34, height = 108 },
+    { name = "", type = "TownZone", x = 4869, y = 6793, z = 0, width = 34, height = 108 },
+    { name = "Army", type = "ZombiesType", x = 5097, y = 6802, z = 0, width = 19, height = 86 },
+    { name = "", type = "TownZone", x = 5097, y = 6802, z = 0, width = 19, height = 86 },
 }

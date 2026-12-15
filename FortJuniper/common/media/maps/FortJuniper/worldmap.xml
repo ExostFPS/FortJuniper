@@ -330,5 +330,135 @@
         <property name="building" value="Industrial" />
       </properties>
     </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="74" y="257" />
+          <point x="95" y="257" />
+          <point x="95" y="270" />
+          <point x="74" y="270" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="119" y="197" />
+          <point x="129" y="197" />
+          <point x="129" y="203" />
+          <point x="119" y="203" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="133" y="197" />
+          <point x="143" y="197" />
+          <point x="143" y="203" />
+          <point x="133" y="203" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="148" y="197" />
+          <point x="158" y="197" />
+          <point x="158" y="203" />
+          <point x="148" y="203" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="247" y="197" />
+          <point x="257" y="197" />
+          <point x="257" y="203" />
+          <point x="247" y="203" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="262" y="197" />
+          <point x="272" y="197" />
+          <point x="272" y="203" />
+          <point x="262" y="203" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="71" y="242" />
+          <point x="113" y="242" />
+          <point x="113" y="250" />
+          <point x="71" y="250" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="secondary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="81" y="232" />
+          <point x="89" y="232" />
+          <point x="89" y="242" />
+          <point x="81" y="242" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="secondary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="81" y="250" />
+          <point x="89" y="250" />
+          <point x="89" y="257" />
+          <point x="81" y="257" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="secondary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="286" y="242" />
+          <point x="300" y="242" />
+          <point x="300" y="250" />
+          <point x="286" y="250" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="secondary" />
+      </properties>
+    </feature>
   </cell>
 </world>

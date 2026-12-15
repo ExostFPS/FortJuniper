@@ -1,5 +1,16 @@
 # Fort Juniper release history
 
+## v0.3.0 — Air operations and utilities
+
+### Added
+
+- Western aviation compound and landing pad, eastern fuel and power annex, and five field tents.
+- Two native three-panel garage entrances and workshop lifts.
+
+### Changed
+
+- Expanded the post to 16 buildings and 12 room-specific loot profiles. Rebuilt the basement and adjusted container rolls.
+
 ## v0.2.0 — Multi-level expansion
 
 ### Added
