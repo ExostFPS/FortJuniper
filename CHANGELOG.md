@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v1.0.6 — Reception signage
+
+### Added
+
+- Vanilla military and medical wall signs at reception and in interview offices.
+
+### Changed
+
+- Rebuilt the supports beneath the in-processing board.
+
 ## v1.0.5 — Permanent in-processing office
 
 ### Added
