@@ -1,5 +1,20 @@
 # Fort Juniper release history
 
+## v1.0.2 — Shuttle lanes and quarantine enclosure
+
+### Added
+
+- Four queue lanes, portable barriers, military intake and seating tents, blue observation tent, four computers, twelve benches and an enclosed generator.
+- Unofficial Mapper’s Community Tile Pack dependency.
+
+### Changed
+
+- Extended the fenced perimeter and connected the tents with dirt paths.
+
+### Removed
+
+- Temporary annex east of the road.
+
 ## v1.0.1 — Tower and loading yard corrections
 
 ### Changed
