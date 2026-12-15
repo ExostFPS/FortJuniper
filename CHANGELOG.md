@@ -1,5 +1,16 @@
 # Fort Juniper release history
 
+## v0.9.0 — Gate and exterior wayfinding
+
+### Added
+
+- Roadside monument, crossing signs, 17 building plates and the bundled FortJuniperMarks tile pack.
+- Directional arrows, crossings, parking stripes and exterior scenes around intake, barracks and freight areas.
+
+### Changed
+
+- Updated 1,785 ground squares.
+
 ## v0.8.1 — Supported awnings and food distribution
 
 ### Added
