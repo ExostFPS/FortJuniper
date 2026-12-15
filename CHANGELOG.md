@@ -1,5 +1,12 @@
 # Fort Juniper release history
 
+## v1.0.4 — Tent floors and processing lanes
+
+### Changed
+
+- Replaced the old receiving canopy with two canvas tents, a marked entrance and portable lanes.
+- Matched ten tent floors to canvas colors using vanilla fabric tiles.
+
 ## v1.0.3 — Unpaved evacuation turnout
 
 ### Changed

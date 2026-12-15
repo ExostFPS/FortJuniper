@@ -714,6 +714,45 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
+          <point x="165" y="201" />
+          <point x="167" y="201" />
+          <point x="167" y="207" />
+          <point x="165" y="207" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="path" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="175" y="201" />
+          <point x="177" y="201" />
+          <point x="177" y="207" />
+          <point x="175" y="207" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="path" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="167" y="202" />
+          <point x="175" y="202" />
+          <point x="175" y="203" />
+          <point x="167" y="203" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="path" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
           <point x="128" y="221" />
           <point x="149" y="221" />
           <point x="149" y="235" />
@@ -1047,6 +1086,32 @@
       </geometry>
       <properties>
         <property name="building" value="CommunityServices" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="162" y="195" />
+          <point x="170" y="195" />
+          <point x="170" y="201" />
+          <point x="162" y="201" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="CommunityServices" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="172" y="195" />
+          <point x="180" y="195" />
+          <point x="180" y="201" />
+          <point x="172" y="201" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Medical" />
       </properties>
     </feature>
     <feature>
