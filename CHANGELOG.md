@@ -1,5 +1,17 @@
 # Fort Juniper release history
 
+## v0.9.3 — Observation hall and guard towers
+
+### Added
+
+- Sixteen full-height hall-facing panels, six regrouped observation stations, aisle markings and clinical finishes.
+- Exterior sector numbers, shades, flags, notice boards and pavement lettering.
+
+### Changed
+
+- Replaced four 8×8 posts with 5×7 three-story towers with lockers, relay landings and glazed watch rooms.
+- Doubled total surface spawn weight to 1,976 and quadrupled priority weights at the armory, barracks and medical areas.
+
 ## v0.9.1 — Patient handoff
 
 ### Added
