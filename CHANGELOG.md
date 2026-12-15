@@ -1,5 +1,13 @@
 # Fort Juniper release history
 
+## v0.9.9 — Western flight enclosure
+
+### Changed
+
+- Relocated the helipad to a fenced extension at 4857, 6845 with an eastern gate and the original shelter intact.
+- Converted 16 portable lights to vanilla floodlights and standardized outdoor freight on native pallets and crates.
+- Reworked passenger rails and reduced loose clutter while retaining signs and pavement art.
+
 ## v0.9.8 — Air Ops landing pad
 
 ### Added
