@@ -1,5 +1,11 @@
 # Fort Juniper release history
 
+## v1.0.7 — Administrative signage
+
+### Changed
+
+- Replaced medical signs in the processing building with military and administrative signage.
+
 ## v1.0.6 — Reception signage
 
 ### Added
