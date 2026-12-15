@@ -1,1 +1,1 @@
-Fort Juniper 0.6.0. Keep the common and 42 directories together.
+Fort Juniper 0.7.0. Keep the common and 42 directories together.

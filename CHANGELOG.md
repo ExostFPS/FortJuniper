@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v0.7.0 — Drive-through motor pool
+
+### Added
+
+- Paired maintenance lanes, each with four native garage doors, connecting the tire and service annexes to the workshop.
+
+### Changed
+
+- Reworked open parking, vehicle clearances, apron markings and access to lifts.
+
 ## v0.6.0 — Field treatment and inspection
 
 ### Added
