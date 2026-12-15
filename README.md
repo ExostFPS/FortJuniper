@@ -1,8 +1,8 @@
-# Fort Juniper · v0.1.2
+# Fort Juniper · v0.2.0
 
 A military post southwest of Riverside for Project Zomboid Build 42. The highway turnoff is at **5000, 6769**. The main gate is across the tracks at **5000, 6793**.
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3857022682) · [Release downloads](https://github.com/ExostFPS/FortJuniper/releases) · [Change history](CHANGELOG.md) · [Current file changes](releases/v0.1.2.md)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3857022682) · [Release downloads](https://github.com/ExostFPS/FortJuniper/releases) · [Change history](CHANGELOG.md) · [Current file changes](releases/v0.2.0.md)
 
 **AI disclosure** — AI produced the mod under human creative direction. The project began as a custom map for a private server shared with friends.
 

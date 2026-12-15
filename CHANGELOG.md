@@ -1,5 +1,17 @@
 # Fort Juniper release history
 
+## v0.2.0 — Multi-level expansion
+
+### Added
+
+- Upper floors for nine buildings, a third command level and four equipped lookout posts.
+- Underground concourse with reserve stores, communications, medical care and accommodation.
+- Dedicated military container distributions and five floor plans.
+
+### Removed
+
+- Obsolete single-level HTML exercise.
+
 ## v0.1.2 — World map labels
 
 ### Added

@@ -1,4 +1,4 @@
-name=Fort Juniper | Riverside Military Post 0.1.2
+name=Fort Juniper | Riverside Military Post 0.2.0
 id=FortJuniper
 versionMin=42.20
-description=Military logistics post west of the Riverside country club. Map ID FortJuniper. No dependencies.
+description=Riverside logistics post with underground facilities. Use a new world for cell 19,26.

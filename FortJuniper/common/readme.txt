@@ -1,1 +1,1 @@
-Fort Juniper 0.1.2. Map terrain and metadata live under common/media/maps. Keep both 42 and common.
+Fort Juniper 0.2.0. Keep the common and 42 directories together.
