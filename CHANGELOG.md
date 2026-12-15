@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v1.0.1 — Tower and loading yard corrections
+
+### Changed
+
+- Aligned clinic check-in panels, locker access, shipping aisles, workshop shelves, baggage tiles, pavement markings and a two-part patient chair.
+
+### Removed
+
+- Watch-room deck projections, railings, airside tug and trailer.
+
 ## v1.0 — Shuttle holding yard
 
 ### Added

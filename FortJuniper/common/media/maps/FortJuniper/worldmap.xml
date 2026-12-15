@@ -571,10 +571,49 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
-          <point x="189" y="156" />
+          <point x="189" y="151" />
+          <point x="209" y="151" />
+          <point x="209" y="161" />
+          <point x="189" y="161" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="tertiary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="185" y="159" />
+          <point x="189" y="159" />
+          <point x="189" y="161" />
+          <point x="185" y="161" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="tertiary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="209" y="156" />
           <point x="210" y="156" />
-          <point x="210" y="165" />
-          <point x="189" y="165" />
+          <point x="210" y="160" />
+          <point x="209" y="160" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="tertiary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="186" y="165" />
+          <point x="189" y="161" />
+          <point x="206" y="161" />
+          <point x="209" y="165" />
         </coordinates>
       </geometry>
       <properties>
@@ -601,6 +640,58 @@
           <point x="228" y="163" />
           <point x="228" y="165" />
           <point x="224" y="165" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="tertiary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="235" y="158" />
+          <point x="262" y="158" />
+          <point x="262" y="162" />
+          <point x="235" y="162" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="tertiary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="248" y="162" />
+          <point x="252" y="162" />
+          <point x="252" y="165" />
+          <point x="248" y="165" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="tertiary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="243" y="157" />
+          <point x="244" y="157" />
+          <point x="244" y="158" />
+          <point x="243" y="158" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="tertiary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="257" y="157" />
+          <point x="258" y="157" />
+          <point x="258" y="158" />
+          <point x="257" y="158" />
         </coordinates>
       </geometry>
       <properties>
@@ -904,6 +995,32 @@
       </geometry>
       <properties>
         <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="238" y="151" />
+          <point x="248" y="151" />
+          <point x="248" y="157" />
+          <point x="238" y="157" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Medical" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="252" y="151" />
+          <point x="262" y="151" />
+          <point x="262" y="157" />
+          <point x="252" y="157" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="CommunityServices" />
       </properties>
     </feature>
     <feature>
