@@ -1,5 +1,6 @@
-name=Fort Juniper | Riverside Military Post 0.9.9
+name=Fort Juniper | Riverside Military Post 1.0
 id=FortJuniper
+poster=poster.png
 require=simonMDsTiles
 versionMin=42.20
 pack=FortJuniperMarks

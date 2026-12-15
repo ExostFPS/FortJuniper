@@ -1,5 +1,16 @@
 # Fort Juniper release history
 
+## v1.0 — Shuttle holding yard
+
+### Added
+
+- A west-entry screening yard, check desk, three covered observation beds and a south transfer gate.
+- Main gate cover artwork.
+
+### Changed
+
+- Corrected dish placement on all three antenna towers and increased cell density weight from 1,976 to 3,115 across 260 outdoor chunks.
+
 ## v0.9.9 — Western flight enclosure
 
 ### Changed
