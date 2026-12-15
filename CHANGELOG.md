@@ -1,5 +1,11 @@
 # Fort Juniper release history
 
+## v0.1.2 — World map labels
+
+### Added
+
+- Regional and local Fort Juniper labels on the in-game map at different zoom levels.
+
 ## v0.1.1 — Build 42 map discovery
 
 ### Changed

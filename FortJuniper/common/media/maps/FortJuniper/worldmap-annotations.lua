@@ -1,0 +1,17 @@
+return function(mapUI)
+    local symbols = mapUI.javaObject:getAPIv3():getSymbolsAPIv2()
+    local function label(text, layer, scale, low, high)
+        local mark = symbols:addUntranslatedText(text, layer, 5000, 6846)
+        mark:setRGBA(0, 0, 0, 0)
+        mark:setScale(scale)
+        mark:setAnchor(0.5, 0.5)
+        mark:setRotation(0)
+        mark:setMatchPerspective(true)
+        mark:setApplyZoom(true)
+        mark:setMinZoom(low)
+        mark:setMaxZoom(high)
+        mark:setUserDefined(false)
+    end
+    label("FORT JUNIPER", "text-town", 2.4, 0, 13.5)
+    label("Fort Juniper", "text-place", 0.6, 13, 17)
+end

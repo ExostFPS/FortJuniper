@@ -4,10 +4,10 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
-          <point x="64" y="165" />
+          <point x="0" y="165" />
           <point x="300" y="165" />
           <point x="300" y="173" />
-          <point x="64" y="173" />
+          <point x="0" y="173" />
         </coordinates>
       </geometry>
       <properties>
@@ -261,19 +261,21 @@
         <property name="building" value="Industrial" />
       </properties>
     </feature>
-  </cell>
-  <cell x="17" y="22">
     <feature>
       <geometry type="Polygon">
         <coordinates>
-          <point x="0" y="165" />
-          <point x="20" y="165" />
-          <point x="20" y="173" />
-          <point x="0" y="173" />
+          <point x="131" y="0" />
+          <point x="136" y="0" />
+          <point x="174" y="80" />
+          <point x="235" y="141" />
+          <point x="235" y="165" />
+          <point x="231" y="165" />
+          <point x="231" y="143" />
+          <point x="170" y="82" />
         </coordinates>
       </geometry>
       <properties>
-        <property name="highway" value="primary" />
+        <property name="highway" value="trail" />
       </properties>
     </feature>
   </cell>
