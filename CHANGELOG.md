@@ -1,5 +1,19 @@
 # Fort Juniper release history
 
+## v1.0.11 — Queue and wash point
+
+### Added
+
+- Covered wash station, wooden cargo crates and hand trucks.
+
+### Changed
+
+- Set back queue fencing, installed a first-aid cross, simplified reception to one post-and-chain divider and cleared the tent approaches.
+
+### Removed
+
+- Redundant intake and aid directions, tent arrows and medical wall signs at the wash station.
+
 ## v1.0.10 — Secure reception windows
 
 ### Added
