@@ -1,5 +1,11 @@
 # Fort Juniper release history
 
+## v1.0.17 — Rail gate roof extensions
+
+### Changed
+
+- Extended both portal roofs over the full depth of the steel supports.
+
 ## v1.0.16 — Rail support clearance
 
 ### Removed
