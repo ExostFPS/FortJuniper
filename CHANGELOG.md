@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v1.0.14 — Rail operations
+
+### Added
+
+- East and west rail control buildings with raised overhead shutters.
+
+### Changed
+
+- Rebuilt rolling stock around a Louisville-style boxcar and loaded flatbed. Repainted the service yard and expanded freight handling details.
+
 ## v1.0.13 — Freight terminal
 
 ### Added

@@ -1130,6 +1130,32 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
+          <point x="66" y="174" />
+          <point x="70" y="174" />
+          <point x="70" y="178" />
+          <point x="66" y="178" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="102" y="174" />
+          <point x="106" y="174" />
+          <point x="106" y="178" />
+          <point x="102" y="178" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
           <point x="299" y="205" />
           <point x="313" y="205" />
           <point x="313" y="214" />
