@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v1.0.20 — Rail decking and supply crates
+
+### Added
+
+- First-generation supply rolls for 53 wooden crates, each with one tool or equipment item and two to four supplies.
+
+### Changed
+
+- Replaced overlapping rail and ground layers beneath three stationary cars with vanilla decking.
+
 ## v1.0.19 — Guardhouse corner alignment
 
 ### Changed
