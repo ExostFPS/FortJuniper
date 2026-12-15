@@ -519,6 +519,32 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
+          <point x="81" y="270" />
+          <point x="89" y="270" />
+          <point x="89" y="284" />
+          <point x="81" y="284" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="tertiary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="81" y="284" />
+          <point x="90" y="284" />
+          <point x="90" y="293" />
+          <point x="81" y="293" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="tertiary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
           <point x="128" y="221" />
           <point x="149" y="221" />
           <point x="149" y="235" />

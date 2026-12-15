@@ -1,5 +1,11 @@
 # Fort Juniper release history
 
+## v0.9.8 — Air Ops landing pad
+
+### Added
+
+- A 9×9 helipad south of Air Ops at 4885, 6888 with vanilla road markings.
+
 ## v0.9.7 — Aircraft hangar
 
 ### Added
