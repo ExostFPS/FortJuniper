@@ -1,5 +1,17 @@
 # Fort Juniper release history
 
+## v0.5.0 — Containment and secure storage
+
+### Added
+
+- Second basement with an airlock, observation gallery, isolation rooms, labs and support spaces.
+- Armory screening area, issue counter, vault, guard hut and security doors.
+- Patient intake, overflow treatment spaces, transfer porch and evacuation lane.
+
+### Changed
+
+- Expanded lighting to 110 room switches and loot to 14 profiles with optional Vanilla Firearms Expanded integration.
+
 ## v0.4.0 — Lighting and architecture
 
 ### Added

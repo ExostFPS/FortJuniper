@@ -177,19 +177,6 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
-          <point x="127" y="257" />
-          <point x="150" y="257" />
-          <point x="150" y="270" />
-          <point x="127" y="270" />
-        </coordinates>
-      </geometry>
-      <properties>
-        <property name="building" value="Industrial" />
-      </properties>
-    </feature>
-    <feature>
-      <geometry type="Polygon">
-        <coordinates>
           <point x="168" y="256" />
           <point x="187" y="256" />
           <point x="187" y="266" />
@@ -402,6 +389,32 @@
           <point x="272" y="197" />
           <point x="272" y="203" />
           <point x="262" y="203" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="127" y="257" />
+          <point x="150" y="257" />
+          <point x="150" y="270" />
+          <point x="127" y="270" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="building" value="Industrial" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
+          <point x="142" y="273" />
+          <point x="150" y="273" />
+          <point x="150" y="279" />
+          <point x="142" y="279" />
         </coordinates>
       </geometry>
       <properties>
