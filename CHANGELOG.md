@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v0.8.0 — Building footprints and streetscape
+
+### Added
+
+- Native XML and binary map layers, building footprints, eight zoom-dependent labels and a north-up preview.
+
+### Changed
+
+- Reworked barracks and command masonry, upper windows, checkpoint finishes, mess terrace and covered loading areas.
+
 ## v0.7.0 — Drive-through motor pool
 
 ### Added
