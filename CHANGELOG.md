@@ -1,5 +1,16 @@
 # Fort Juniper release history
 
+## v1.0.5 — Permanent in-processing office
+
+### Added
+
+- Waiting seats, two computer stations and three interview offices.
+
+### Changed
+
+- Replaced temporary reception inside the fort with a paved building at 4970, 6804.
+- Repaired the eastern end wall of the outdoor waiting tent.
+
 ## v1.0.4 — Tent floors and processing lanes
 
 ### Changed
