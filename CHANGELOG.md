@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v1.0.10 — Secure reception windows
+
+### Added
+
+- Enclosed staff room with keypad entry, two east-facing service windows and portable queue rails.
+
+### Changed
+
+- Mounted the processing board on two vanilla metal posts.
+
 ## v1.0.7 — Administrative signage
 
 ### Changed
