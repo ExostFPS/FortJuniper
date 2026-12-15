@@ -1,5 +1,11 @@
 # Fort Juniper release history
 
+## v1.0.16 — Rail support clearance
+
+### Removed
+
+- Four fence sections that overlapped the steel posts at both rail gates.
+
 ## v1.0.15 — Rail gate barriers
 
 ### Added
