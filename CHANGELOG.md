@@ -1,5 +1,19 @@
 # Fort Juniper release history
 
+## v0.9.1 — Patient handoff
+
+### Added
+
+- Garden bench and drinking water at the handoff point.
+
+### Changed
+
+- Extended the check-in roof over the cot and cleared the route to the road.
+
+### Removed
+
+- Freestanding brick sign wall and concrete barriers.
+
 ## v0.9.0 — Gate and exterior wayfinding
 
 ### Added
