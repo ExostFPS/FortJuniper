@@ -1,5 +1,12 @@
 # Fort Juniper release history
 
+## v1.0.13 — Freight terminal
+
+### Added
+
+- Covered freight station at 4882, 6780 with a stationary train, loading platforms, storage and perimeter controls.
+- Two truck gates and new north hangar bays connected by through lanes to the south apron.
+
 ## v1.0.12 — Exterior table cleanup
 
 ### Removed

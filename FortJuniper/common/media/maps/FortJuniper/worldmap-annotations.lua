@@ -14,6 +14,7 @@ return function(mapUI)
     end
     label("FORT JUNIPER", "text-town", 2.4, 0, 13.5)
     label("Fort Juniper", "text-place", 0.55, 13, 14.5)
+    label("Freight", "text-building", 0.22, 15, 17, 4882, 6780)
     label("Barracks", "text-building", 0.22, 15, 17, 4938, 6828)
     label("HQ", "text-building", 0.22, 15, 17, 5021, 6828)
     label("Clinic", "text-building", 0.22, 15, 17, 5061, 6824)
