@@ -1,5 +1,20 @@
 # Fort Juniper release history
 
+## v0.9.7 — Aircraft hangar
+
+### Added
+
+- Exterior watch decks and steel railings.
+
+### Changed
+
+- Converted the oversized west landing pad into a freight hangar with four garage bays.
+- Replaced observation glass with 16 vanilla panels. Repaired the orders board and portable lights.
+
+### Removed
+
+- Excess generators, retaining the Air Ops and utility yard units.
+
 ## v0.9.6 — Hospital finishes and exterior cleanup
 
 ### Changed
