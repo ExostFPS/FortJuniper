@@ -1,5 +1,11 @@
 # Fort Juniper release history
 
+## v1.0.19 — Guardhouse corner alignment
+
+### Changed
+
+- Aligned adjoining white brick faces around the corners of both rail guardhouses.
+
 ## v1.0.18 — Rail guardhouse security
 
 ### Added
