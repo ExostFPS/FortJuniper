@@ -1,5 +1,12 @@
 # Fort Juniper release history
 
+## v0.6.0 — Field treatment and inspection
+
+### Added
+
+- Simon MD’s Tiles dependency and quarantine scenery.
+- Covered check-in, inspection bays, wash point, transfer pad and additional outdoor supply staging.
+
 ## v0.5.0 — Containment and secure storage
 
 ### Added
