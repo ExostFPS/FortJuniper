@@ -1,5 +1,19 @@
 # Fort Juniper release history
 
+## v0.8.1 — Supported awnings and food distribution
+
+### Added
+
+- 18 supports on nine awnings. All 25 covered entrances and shelters received checks for corner support.
+
+### Changed
+
+- Standardized brickwork, stone entrances and trim. Restricted regular food rolls to dining and kitchen areas, with occasional rations in selected crates and shelves. Switched B1 rations to bunker loot and filtered mixed pools locally.
+
+### Removed
+
+- Plastic wall coverings.
+
 ## v0.8.0 — Building footprints and streetscape
 
 ### Added
