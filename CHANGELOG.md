@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v1.0.15 — Rail gate barriers
+
+### Added
+
+- Two decorative black-and-yellow boom arms across the tracks.
+
+### Changed
+
+- Replaced brick portal walls with concrete-base metal fencing.
+
 ## v1.0.14 — Rail operations
 
 ### Added
