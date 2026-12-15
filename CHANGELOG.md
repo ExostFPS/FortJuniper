@@ -1,5 +1,12 @@
 # Fort Juniper release history
 
+## v0.1.1 — Build 42 map discovery
+
+### Changed
+
+- Moved the map from the version-specific media directory to common/media/maps/FortJuniper while retaining the mod ID and map name.
+- Updated installation and map-loading checks for fresh worlds.
+
 ## v0.1.0 — Riverside military post
 
 ### Added

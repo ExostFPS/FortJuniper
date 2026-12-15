@@ -1,1 +1,1 @@
-Fort Juniper uses the 42 directory. Keep both folders.
+Fort Juniper 0.1.1. Map terrain and metadata live under common/media/maps. Keep both 42 and common.
