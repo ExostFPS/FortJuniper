@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v1.0.18 — Rail guardhouse security
+
+### Added
+
+- White HQ-style corner trim, black keypad doors and metal bars on all six guardhouse windows.
+
+### Changed
+
+- Matched door headers to the red brick walls.
+
 ## v1.0.17 — Rail gate roof extensions
 
 ### Changed
