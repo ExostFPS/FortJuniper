@@ -1,5 +1,16 @@
 # Fort Juniper release history
 
+## v0.9.6 — Hospital finishes and exterior cleanup
+
+### Changed
+
+- Applied vanilla hospital finishes under B2 stairs and throughout the lower floor. Converted seven workstations to vanilla long metal tables.
+- Corrected the barracks canopy, vending access, shuttle lanes, notices and worn paths.
+
+### Removed
+
+- Exterior water dispensers and the misplaced brick canopy surround.
+
 ## v0.9.5 — Evacuation trail
 
 ### Added
