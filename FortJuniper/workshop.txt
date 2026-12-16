@@ -17,6 +17,10 @@ description=Eventually, I ended up with something I felt was worth sharing with 
 description=
 description=I understand that AI-generated content is a controversial subject, and if this isn't something you're interested in supporting, I completely respect that.
 description=
+description=If you'd like to make changes to Fort Juniper for your own server or build on it for a project of your own, please feel free. I've shared the files AI created on GitHub in the hope that they'll be useful to others, too.
+description=
+description=[url=https://github.com/ExostFPS/FortJuniper]Fort Juniper on GitHub[/url]
+description=
 description=[hr][/hr]
 description=
 description=[img]https://raw.githubusercontent.com/ExostFPS/FortJuniper/main/docs/FortJuniper_Patch.png[/img]
