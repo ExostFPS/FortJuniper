@@ -10,6 +10,21 @@ A military post southwest of Riverside for Project Zomboid Build 42. The highway
 
 [Full-size driving map from Riverside to the main gate](docs/FortJuniper_Riverside_Location.png)
 
+## Development credits
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://github.com/ExostFPS"><img src="https://avatars.githubusercontent.com/u/81048504?s=128&amp;v=4" alt="ExostFPS" width="80" height="80"><br><strong>ExostFPS</strong></a><br>Creator and project lead</td>
+<td align="center" width="50%"><a href="https://openai.com/chatgpt/"><img src="https://avatars.githubusercontent.com/u/14957082?s=128&amp;v=4" alt="OpenAI" width="64" height="64"><br><strong>ChatGPT by OpenAI</strong></a><br>AI development tool</td>
+</tr>
+<tr>
+<td valign="top">Designed the base layout, chose references, playtested the map, and directed revisions.</td>
+<td valign="top">Generated map data, wrote scripts, created artwork, and helped troubleshoot tile placement and packaging.</td>
+</tr>
+</table>
+
+Fort Juniper is an independent community project. OpenAI does not sponsor or maintain the mod.
+
 ## Installation
 
 Download the [v1.0.24 Workshop ZIP](https://github.com/ExostFPS/FortJuniper/releases/download/v1.0.24/FortJuniper_B42_v1.0.24_Workshop.zip) for the packaged version. For local play, copy `FortJuniper/Contents/mods/FortJuniper` into `Zomboid/mods`.
