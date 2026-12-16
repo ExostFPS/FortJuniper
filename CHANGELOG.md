@@ -1,5 +1,17 @@
 # Fort Juniper release history
 
+## v1.0.24 — Fort-wide zombie population
+
+### Added
+
+- One-time server and single-player population targets across 191 sectors with 4,557 candidate positions.
+- A combined target of 400 zombies, with 288 at ground level, 54 upstairs, 36 on B1 and 22 on B2.
+- Existing zombie counts, player-distance checks, obstruction checks and persistent sector tracking to prevent scripted refills.
+
+### Changed
+
+- Concentrated placements around the barracks, armory and hospital without altering global sandbox settings.
+
 ## v1.0.23 — HQ wall and canopy visibility
 
 ### Added
