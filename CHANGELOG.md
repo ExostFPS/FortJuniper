@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v1.0.23 — HQ wall and canopy visibility
+
+### Added
+
+- Exterior roof records for 16 entrance canopies.
+
+### Changed
+
+- Reassigned the B2 connector to the underground building to resolve overlapping HQ wall ownership.
+
 ## v1.0.22 — Workshop metadata
 
 ### Added
