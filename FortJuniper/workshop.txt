@@ -1,0 +1,9 @@
+version=1
+title=Fort Juniper | Riverside Military Post
+description=Build 42.20+ military map near Riverside. Includes a three-story hospital, underground labs, a freight terminal and an air operations compound.
+description=
+description=Requires Simon MD's Tiles and Unofficial Mappers Community Tile Pack.
+description=Map folder and Mod ID: FortJuniper
+description=Use a new world for cells 18,26 and 19,26.
+tags=Map;Build 42
+visibility=private

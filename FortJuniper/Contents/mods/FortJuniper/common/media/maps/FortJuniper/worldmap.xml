@@ -168,6 +168,19 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
+          <point x="245" y="231" />
+          <point x="278" y="231" />
+          <point x="278" y="235" />
+          <point x="245" y="235" />
+        </coordinates>
+      </geometry>
+      <properties>
+        <property name="highway" value="tertiary" />
+      </properties>
+    </feature>
+    <feature>
+      <geometry type="Polygon">
+        <coordinates>
           <point x="64" y="178" />
           <point x="320" y="178" />
           <point x="320" y="183" />
@@ -1020,7 +1033,7 @@
         </coordinates>
       </geometry>
       <properties>
-        <property name="building" value="Medical" />
+        <property name="building" value="Industrial" />
       </properties>
     </feature>
     <feature>

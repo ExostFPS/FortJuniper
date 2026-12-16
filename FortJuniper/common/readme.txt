@@ -1,1 +1,0 @@
-Fort Juniper 1.0.20. Keep the common and 42 directories together.

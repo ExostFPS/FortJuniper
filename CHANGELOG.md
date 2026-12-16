@@ -1,5 +1,22 @@
 # Fort Juniper release history
 
+## v1.0.21 — Three-story hospital and crew quarters
+
+### Added
+
+- Three-story brick hospital with white corner trim, ambulance unloading canopy, curtained wards, roof stairs and rooftop helipad.
+- Restricted hospital transfer stair with a sealed B1 landing, controlled lab access and makeshift barricades at the original stairway.
+- Separate Workshop upload package alongside the standard distribution.
+
+### Changed
+
+- Converted the Air Ops treatment area to an open crew lounge, kitchenette and sleeping area. Updated nonmedical sleeping quarters.
+- Reworked dispatch cubicles, windows, masonry, fuel lanes, quarantine notice placement and corridor finishes.
+
+### Removed
+
+- Redundant aid station sign.
+
 ## v1.0.20 — Rail decking and supply crates
 
 ### Added
