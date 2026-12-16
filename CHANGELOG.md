@@ -1,5 +1,15 @@
 # Fort Juniper release history
 
+## v1.0.22 — Workshop metadata
+
+### Added
+
+- Matching mod.info and poster files under common alongside the Build 42 copies.
+
+### Changed
+
+- Updated Workshop metadata for existing item 3857022682 while retaining a single FortJuniper identifier and map folder.
+
 ## v1.0.21 — Three-story hospital and crew quarters
 
 ### Added
