@@ -1,8 +1,8 @@
-name=Fort Juniper | Riverside Military Post 1.0.24
+name=Fort Juniper 1.1 | Riverside Military Post
 id=FortJuniper
 poster=poster.png
 require=simonMDsTiles,UnofficialMappersCommunityTilePack
 versionMin=42.20
-pack=FortJuniperMarks
-tiledef=FortJuniperMarks 6183
+pack=FortJuniperArt10
+tiledef=FortJuniperArt10 6183
 description=Riverside logistics post with underground facilities. Use a new world for cells 18,26 and 19,26.
