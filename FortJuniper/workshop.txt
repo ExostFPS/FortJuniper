@@ -1,6 +1,6 @@
 version=1
 id=3857022682
-title=Fort Juniper | Riverside Military Post
+title=Fort Juniper 1.1 | Riverside Military Post
 description=[h1]⚠ PLEASE READ — AI DEVELOPMENT DISCLOSURE ⚠[/h1]
 description=
 description=[b]This mod was created entirely through the use of AI, with human creativity at the core of its development.[/b]
