@@ -794,6 +794,13 @@ Events.OnPreDistributionMerge.Add(function()
   for _,t in ipairs(Distributions) do
     if t.armystorage and t.medicalstorage and t.laboratory and t.office then rooms=t break end
   end
+  -- Dedicated distribution for the barracks changing area only.
+  ProceduralDistributions.list.FJ_Uniforms={rolls=4,items={"Shirt_CamoGreen",15,"Trousers_CamoGreen",15,"Jacket_ArmyCamoGreen",15,"Tshirt_ArmyGreen",15,"Shoes_ArmyBoots",15,"Hat_BeretArmy",15,"Shirt_CamoDesert",15,"Trousers_CamoDesert",15,"Jacket_ArmyOliveDrab",15}}
+  rooms.fjmess={
+    shelves=pool({"StoreShelfSnacks","GigamartCandy"}),
+    counter=pool({"KitchenDishes"}),
+  }
+  rooms.fjchanging={locker=pool({"FJ_Uniforms"})}
   for suffix,p in pairs(profiles) do
     local r=clone(rooms[p[1]] or {})
     r.militarycrate=pool(p[2])
