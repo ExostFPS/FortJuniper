@@ -40,8 +40,8 @@
         <coordinates>
           <point x="195" y="173" />
           <point x="205" y="173" />
-          <point x="205" y="294" />
-          <point x="195" y="294" />
+          <point x="205" y="292" />
+          <point x="195" y="292" />
         </coordinates>
       </geometry>
       <properties>
@@ -105,8 +105,8 @@
         <coordinates>
           <point x="113" y="286" />
           <point x="286" y="286" />
-          <point x="286" y="294" />
-          <point x="113" y="294" />
+          <point x="286" y="292" />
+          <point x="113" y="292" />
         </coordinates>
       </geometry>
       <properties>
@@ -493,10 +493,10 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
-          <point x="105" y="287" />
-          <point x="113" y="287" />
-          <point x="113" y="291" />
-          <point x="105" y="291" />
+          <point x="105" y="285" />
+          <point x="113" y="285" />
+          <point x="113" y="289" />
+          <point x="105" y="289" />
         </coordinates>
       </geometry>
       <properties>
@@ -506,10 +506,10 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
-          <point x="286" y="287" />
-          <point x="294" y="287" />
-          <point x="294" y="291" />
-          <point x="286" y="291" />
+          <point x="286" y="285" />
+          <point x="294" y="285" />
+          <point x="294" y="289" />
+          <point x="286" y="289" />
         </coordinates>
       </geometry>
       <properties>
@@ -625,8 +625,8 @@
         <coordinates>
           <point x="72" y="283" />
           <point x="102" y="283" />
-          <point x="102" y="293" />
-          <point x="72" y="293" />
+          <point x="102" y="291" />
+          <point x="72" y="291" />
         </coordinates>
       </geometry>
       <properties>
@@ -948,10 +948,10 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
-          <point x="107" y="291" />
-          <point x="112" y="291" />
-          <point x="112" y="298" />
-          <point x="107" y="298" />
+          <point x="107" y="289" />
+          <point x="112" y="289" />
+          <point x="112" y="296" />
+          <point x="107" y="296" />
         </coordinates>
       </geometry>
       <properties>
@@ -961,10 +961,10 @@
     <feature>
       <geometry type="Polygon">
         <coordinates>
-          <point x="288" y="291" />
-          <point x="293" y="291" />
-          <point x="293" y="298" />
-          <point x="288" y="298" />
+          <point x="288" y="289" />
+          <point x="293" y="289" />
+          <point x="293" y="296" />
+          <point x="288" y="296" />
         </coordinates>
       </geometry>
       <properties>

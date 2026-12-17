@@ -1,7 +1,7 @@
 objects = {
-    { name = "", type = "TownZone", x = 4869, y = 6793, z = 0, width = 227, height = 108 },
+    { name = "", type = "TownZone", x = 4869, y = 6793, z = 0, width = 227, height = 106 },
     { name = "", type = "TownZone", x = 5096, y = 6802, z = 0, width = 20, height = 86 },
-    { name = "Army", type = "ZombiesType", x = 4869, y = 6793, z = 0, width = 34, height = 108 },
+    { name = "Army", type = "ZombiesType", x = 4869, y = 6793, z = 0, width = 34, height = 106 },
     { name = "Army", type = "ZombiesType", x = 5096, y = 6802, z = 0, width = 20, height = 86 },
     { name = "Army", type = "ZombiesType", x = 4903, y = 6793, z = 0, width = 15, height = 23 },
     { name = "Doctor", type = "ZombiesType", x = 4918, y = 6793, z = 0, width = 26, height = 23 },
@@ -15,7 +15,7 @@ objects = {
     { name = "Army", type = "ZombiesType", x = 4903, y = 6852, z = 0, width = 144, height = 32 },
     { name = "CarRepair", type = "ZombiesType", x = 5047, y = 6852, z = 0, width = 30, height = 32 },
     { name = "Army", type = "ZombiesType", x = 5077, y = 6852, z = 0, width = 19, height = 32 },
-    { name = "Army", type = "ZombiesType", x = 4903, y = 6884, z = 0, width = 193, height = 17 },
+    { name = "Army", type = "ZombiesType", x = 4903, y = 6884, z = 0, width = 193, height = 15 },
     { name = "fjpatrol", type = "ParkingStall", x = 4968, y = 6820, z = 0, width = 3, height = 5, properties = { Direction = "N" } },
     { name = "fjpatrol", type = "ParkingStall", x = 4973, y = 6820, z = 0, width = 3, height = 5, properties = { Direction = "N" } },
     { name = "fjpatrol", type = "ParkingStall", x = 4978, y = 6820, z = 0, width = 3, height = 5, properties = { Direction = "N" } },
