@@ -1,12 +1,12 @@
-# Fort Juniper · v1.0.24
+# Fort Juniper · v1.1
 
 A military post southwest of Riverside for Project Zomboid Build 42. The highway turnoff is at **5000, 6769**. The main gate is across the tracks at **5000, 6793**.
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3857022682) · [Release downloads](https://github.com/ExostFPS/FortJuniper/releases) · [Change history](CHANGELOG.md) · [Compare all 43 versions](HISTORY.md)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3857022682) · [Release downloads](https://github.com/ExostFPS/FortJuniper/releases) · [Change history](CHANGELOG.md) · [Compare all 44 versions](HISTORY.md)
 
 **AI disclosure** — AI produced the mod under human creative direction. The project began as a custom map for a private server shared with friends.
 
-![Fort Juniper from above](docs/FortJuniper_Workshop_4K.jpg)
+![Fort Juniper from above](docs/FortJuniper_1.1_Overview.jpg)
 
 [Full-size driving map from Riverside to the main gate](docs/FortJuniper_Riverside_Location.png)
 
@@ -27,7 +27,7 @@ Fort Juniper is an independent community project. OpenAI does not sponsor or mai
 
 ## Installation
 
-Download the [v1.0.24 Workshop ZIP](https://github.com/ExostFPS/FortJuniper/releases/download/v1.0.24/FortJuniper_B42_v1.0.24_Workshop.zip) for the packaged version. For local play, copy `FortJuniper/Contents/mods/FortJuniper` into `Zomboid/mods`.
+Download the [v1.1 Workshop ZIP](https://github.com/ExostFPS/FortJuniper/releases/download/v1.1/FortJuniper_B42_v1.1_Workshop.zip) for the packaged version. For local play, copy `FortJuniper/Contents/mods/FortJuniper` into `Zomboid/mods`.
 
 Use a fresh world to see all map changes. Back up existing saves before switching builds. Only one Fort Juniper version should be active.
 
@@ -45,7 +45,7 @@ Required tile packs for this version
 
 ## Archive
 
-[Version index and map comparisons](HISTORY.md) · [Latest file changes](releases/v1.0.24.md) · [All release branches](https://github.com/ExostFPS/FortJuniper/branches/all)
+[Version index and map comparisons](HISTORY.md) · [Latest file changes](releases/v1.1.md) · [All release branches](https://github.com/ExostFPS/FortJuniper/branches/all)
 
 Each `release/v*` branch and matching tag contains the mod files for one recovered version. Release assets preserve the original ZIPs, including any bundled previews and historical installation notes. [SHA256SUMS](SHA256SUMS) covers the original packages. Commit timestamps follow the archive records. The history was reconstructed from saved builds.
 

@@ -8,6 +8,7 @@ Room records include exterior canopy definitions from v1.0.23 onward. Density is
 
 | Version | Change notes | Ground | Upper | Basement | Room records | Density |
 |---|---|---:|---:|---:|---:|---:|
+| [v1.1](https://github.com/ExostFPS/FortJuniper/releases/tag/v1.1) | [Facilities and access improvements](releases/v1.1.md) | 9,041 | 1,329 | 2,594 | 213 | 3,143 |
 | [v1.0.24](https://github.com/ExostFPS/FortJuniper/releases/tag/v1.0.24) | [Fort-wide zombie population](releases/v1.0.24.md) | 0 | 0 | 0 | 150 | 3,143 |
 | [v1.0.23](https://github.com/ExostFPS/FortJuniper/releases/tag/v1.0.23) | [HQ wall and canopy visibility](releases/v1.0.23.md) | 0 | 0 | 0 | 150 | 3,143 |
 | [v1.0.22](https://github.com/ExostFPS/FortJuniper/releases/tag/v1.0.22) | [Workshop metadata](releases/v1.0.22.md) | 0 | 0 | 0 | 134 | 3,143 |

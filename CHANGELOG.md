@@ -1,5 +1,28 @@
 # Fort Juniper release history
 
+## v1.1 - Facilities and access improvements
+
+### Added
+
+- Added restrooms across the post and 14 portable toilets, one by each guard tower and ten elsewhere outdoors.
+- Built a shared B1 barracks washroom with a metal hall door, restroom sign, tiled stalls, floor drains, a direct opening into the showers and lockers stocked with military clothing.
+- Added more dining tables and chairs, vending machines, drink counters and snack shelves to the mess hall.
+- Added metal barricades to the armory windows and a security door at the stairwell.
+
+### Changed
+
+- Reworked hospital reception, exam-room privacy curtains and stair access. Installed glass entrance doors with one glass panel on each side, matched the interior walls and realigned the emergency crosswalk.
+- Moved the B2 restroom to the southwest corner and the mess hall restroom to the window side. Refinished the mess hall floor in light gray concrete.
+- Cleared the guard tower landings and corrected misplaced shelving, wardrobes, wall maps and broken wall tiles. Lowered covered crate stacks to prevent roof clipping.
+- Moved the quarantine warning to short posts near the main gate. Replaced the power yard machinery with electrical panels and retained one generator.
+- Updated supply placements and loot tables. Redistributed the 400-zombie target across 178 sectors and 4,260 candidate positions.
+- Updated custom tile names and the texture pack. Replaced the mod poster and Workshop preview with a titled aerial render of the base.
+
+### Removed
+
+- Removed railings around solid stairwell floors, the redundant B1 bathroom and unused monitor consoles.
+- Removed the brick divider and hanging wires in the power yard, the misplaced RECEIVING lettering and the NO PARKING marking near the armory.
+
 ## v1.0.24 — Fort-wide zombie population
 
 ### Added
