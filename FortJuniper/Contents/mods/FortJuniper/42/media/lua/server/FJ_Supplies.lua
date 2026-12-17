@@ -31,12 +31,12 @@ local sites = {
     [227281]=1,
     [34234]=1,
     [34490]=1,
-    [166129]=1,
-    [166130]=1,
-    [166385]=1,
-    [166386]=1,
-    [167154]=1,
-    [167410]=1,
+    [166127]=1,
+    [166128]=1,
+    [166383]=1,
+    [166384]=1,
+    [167152]=1,
+    [167408]=1,
     [167595]=1,
     [167851]=1,
     [173446]=1,
@@ -84,3 +84,38 @@ end
 MapObjects.OnNewWithSprite("carpentry_01_16",seed,5)
 MapObjects.OnNewWithSprite("carpentry_01_17",seed,5)
 
+
+-- Place reading material on the two vanilla low table surfaces.
+local function loungeMagazines(obj)
+    local sq = obj:getSquare()
+    if not sq or sq:getX() ~= 5060 or (sq:getZ() ~= 1 and sq:getZ() ~= 2) then return end
+    local y = sq:getY()
+    if y ~= 6826 and y ~= 6827 then return end
+    local height = obj:getSurfaceOffsetNoTable() / 96
+    if y == 6826 then
+        sq:SpawnWorldInventoryItem("Base.Magazine", 0.42, 0.61, height)
+    else
+        sq:SpawnWorldInventoryItem("Base.Magazine", 0.33, 0.25, height)
+        sq:SpawnWorldInventoryItem("Base.Magazine", 0.65, 0.56, height)
+    end
+end
+MapObjects.OnNewWithSprite("furniture_tables_low_01_1", loungeMagazines, 5)
+MapObjects.OnNewWithSprite("furniture_tables_low_01_0", loungeMagazines, 5)
+
+-- B1 recreation room, north-facing oak shelves along the south wall.
+local recBooks = {
+    [4986] = {"Book_Military", "Book_MilitaryHistory", "Paperback_MilitaryHistory", "Magazine_Military"},
+    [4987] = {"BookFirstAid1", "BookFirstAid2", "BookCarpentry1", "Magazine"},
+    [4988] = {"BookMechanic1", "BookElectrician1", "BookMechanic2", "Magazine_Military"},
+    [4989] = {"Paperback_Military", "Book_MilitaryHistory", "Magazine_Military", "Magazine"},
+}
+MapObjects.OnNewWithSprite("furniture_shelving_01_43", function(obj)
+    local sq = obj:getSquare()
+    if not sq or sq:getZ() ~= -1 or sq:getY() ~= 6858 then return end
+    local items = recBooks[sq:getX()]
+    if not items then return end
+    local box = obj:getContainer()
+    if not box or box:getType() ~= "shelves" or box:isExplored() or not box:getItems():isEmpty() then return end
+    for i = 1, #items do box:AddItem("Base." .. items[i]) end
+    box:setExplored(true)
+end, 5)
